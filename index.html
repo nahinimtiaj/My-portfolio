@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- ============================================================
+    META TAGS - Important for Google Search & Social Sharing
+    TO EDIT: Change the content="" values below
+    ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page Title (shows in browser tab and Google search) -->
+  <title>Nafiz Emitaj Nahin | Data Analyst Portfolio</title>
+
+  <!-- Description (shows under your name in Google search) -->
+  <meta name="description"
+    content="Data Analyst with MSc. in Data Analysis. Specializing in Python, SQL, Power BI, Tableau, and Excel. Available for hire.">
+
+  <!-- Social media preview image (optional) -->
+  <meta property="og:title" content="Nafiz Emitaj Nahin | Data Analyst Portfolio">
+  <meta property="og:description"
+    content="Turning raw data into meaningful insights. View my projects and case studies.">
+  <meta property="og:type" content="website">
+
+  <!-- ============================================================
+    STYLESHEETS
+    ============================================================ -->
+
+  <!-- Preconnect to Google Fonts (makes fonts load faster) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Our custom CSS files -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Favicon (the tiny icon in the browser tab) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+
+<body>
+
+  <!-- ============================================================
+    NAVBAR - Fixed top navigation bar
+    Built dynamically by JavaScript from portfolio.json
+    ============================================================ -->
+  <header id="navbar" role="banner"></header>
+
+  <!-- ============================================================
+    MAIN CONTENT
+    Each <section> is filled in by JavaScript (main.js)
+    The id="" is how JavaScript finds each section
+    ============================================================ -->
+  <main>
+
+    <!-- HERO: First thing visitors see -->
+    <section id="hero" aria-label="Introduction"></section>
+
+    <!-- STATS: Numbers that showcase your impact -->
+    <section id="stats" aria-label="Statistics"></section>
+
+    <!-- ABOUT: Your story and education -->
+    <section id="about" aria-label="About Me"></section>
+
+    <!-- SKILLS: Tools and proficiency bars -->
+    <section id="skills" aria-label="Skills and Tools"></section>
+
+    <!-- PROJECTS: Your portfolio work -->
+    <section id="projects" aria-label="Projects"></section>
+
+    <!-- TESTIMONIALS: What others say about you -->
+    <section id="testimonials" aria-label="Testimonials"></section>
+
+    <!-- CONTACT: Get in touch form -->
+    <section id="contact" aria-label="Contact Me"></section>
+
+  </main>
+
+  <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+  <footer id="footer" role="contentinfo"></footer>
+
+  <!-- ============================================================
+    PROJECT MODAL (Case Study Popup)
+    This is the popup that opens when you click a project card
+    ============================================================ -->
+  <div id="modalOverlay" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Project Case Study">
+    <div class="modal" id="modalContent">
+      <!-- Content injected by JavaScript when user clicks a project -->
+    </div>
+  </div>
+
+  <!-- ============================================================
+    JAVASCRIPT
+    This runs last (after HTML loads) so all elements exist first
+    ============================================================ -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

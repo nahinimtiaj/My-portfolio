@@ -1,0 +1,245 @@
+{
+  "personal": {
+    "name": "Nafiz Emitaj Nahin",
+    "title": "Data Analyst",
+    "tagline": "Turning Raw Data Into Meaningful Insights",
+    "shortBio": "Master's graduate in Data Analysis with a passion for uncovering stories hidden in data. I transform complex datasets into clear, actionable decisions that drive business growth.",
+    "email": "nafizemitaj@email.com",
+    "linkedin": "https://www.linkedin.com/in/nafiz-imtiaj-nahin",
+    "github": "https://github.com/nahinimtiaj",
+    "resumeLink": "#",
+    "profileImage": "assets/images/i_add_my_202604150012.png",
+    "heroBackground": "assets/images/hero-bg.jpg"
+  },
+  "about": {
+    "heading": "About Me",
+    "paragraphs": [
+      "Hi! I'm Nafiz — a data analyst who recently completed a Master's degree in Data Analysis. My academic journey gave me a deep understanding of statistical methods, machine learning fundamentals, and data visualization.",
+      "Before my master's, I worked in a business operations role where I saw firsthand how good data can transform decision-making. That's what pushed me to go deeper into the world of analytics.",
+      "I'm currently looking for opportunities where I can apply my analytical skills to solve real-world problems and drive meaningful business outcomes."
+    ],
+    "education": [
+      {
+        "degree": "M.Sc. in Data Analysis",
+        "school": "East Delta University",
+        "year": "2026",
+        "description": "Specialized in statistical modeling, machine learning, and business intelligence."
+      },
+      {
+        "degree": "B.Sc. in Science",
+        "school": "Chittagong College",
+        "year": "2024",
+        "description": "Mathematics"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Data & Analytics",
+      "icon": "📊",
+      "items": [
+        {
+          "name": "Python (Pandas, NumPy)",
+          "level": 85
+        },
+        {
+          "name": "SQL",
+          "level": 90
+        },
+        {
+          "name": "Statistical Analysis",
+          "level": 80
+        }
+      ]
+    },
+    {
+      "category": "Visualization",
+      "icon": "📈",
+      "items": [
+        {
+          "name": "Power BI",
+          "level": 88
+        },
+        {
+          "name": "Tableau",
+          "level": 82
+        },
+        {
+          "name": "Matplotlib / Seaborn",
+          "level": 78
+        }
+      ]
+    },
+    {
+      "category": "Tools & Platforms",
+      "icon": "🛠️",
+      "items": [
+        {
+          "name": "Excel (Advanced)",
+          "level": 95
+        },
+        {
+          "name": "Google Sheets",
+          "level": 90
+        },
+        {
+          "name": "Jupyter Notebook",
+          "level": 85
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Python",
+      "icon": "🐍",
+      "color": "#3776AB"
+    },
+    {
+      "name": "SQL",
+      "icon": "🗄️",
+      "color": "#336791"
+    },
+    {
+      "name": "Power BI",
+      "icon": "📊",
+      "color": "#F2C811"
+    },
+    {
+      "name": "Tableau",
+      "icon": "📉",
+      "color": "#E97627"
+    },
+    {
+      "name": "Excel",
+      "icon": "📗",
+      "color": "#217346"
+    },
+    {
+      "name": "Pandas",
+      "icon": "🐼",
+      "color": "#150458"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "📓",
+      "color": "#F37726"
+    },
+    {
+      "name": "Git",
+      "icon": "🔧",
+      "color": "#F05032"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Sales Dashboard",
+      "category": "Visualization",
+      "description": "Built an interactive Power BI dashboard analyzing $2M+ in annual sales data. Identified top-performing products and seasonal trends that led to a 15% increase in revenue planning accuracy.",
+      "problem": "The company had mountains of sales data in Excel spreadsheets with no way to see trends quickly.",
+      "analysis": "Cleaned and transformed 50,000+ rows of transaction data using Python. Built relational data models and calculated KPIs including MoM growth, customer lifetime value, and regional performance.",
+      "result": "The executive team could now make weekly data-driven decisions. The dashboard reduced reporting time from 8 hours to 15 minutes.",
+      "tools": [
+        "Power BI",
+        "Python",
+        "Excel"
+      ],
+      "image": "assets/images/project1.jpg",
+      "githubLink": "https://github.com/nafizemitaj/sales-dashboard",
+      "liveLink": "#",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Customer Churn Prediction",
+      "category": "Machine Learning",
+      "description": "Developed a machine learning model using Python to predict customer churn with 87% accuracy. Helped a telecom company proactively retain at-risk customers.",
+      "problem": "A telecom company was losing customers without warning. They needed to predict who would leave before it happened.",
+      "analysis": "Used logistic regression and random forest models on 10,000+ customer records. Applied feature engineering and cross-validation techniques learned during my master's program.",
+      "result": "Model deployed to flag at-risk customers monthly. Estimated $200K annual savings from targeted retention campaigns.",
+      "tools": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "Jupyter"
+      ],
+      "image": "assets/images/project2.jpg",
+      "githubLink": "https://github.com/nafizemitaj/churn-prediction",
+      "liveLink": "#",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "COVID-19 Data Analysis",
+      "category": "Data Analysis",
+      "description": "Comprehensive analysis of COVID-19 trends across 50 countries using public datasets. Published interactive visualizations showing vaccination impact on case rates.",
+      "problem": "Public health data was scattered and difficult to interpret for non-technical stakeholders.",
+      "analysis": "Aggregated data from WHO and Johns Hopkins APIs. Used Python for data wrangling and Tableau for storytelling visualizations.",
+      "result": "Published visualization viewed 1,000+ times. Demonstrated 73% correlation between vaccination rates and reduced hospitalization.",
+      "tools": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "APIs"
+      ],
+      "image": "assets/images/project3.jpg",
+      "githubLink": "https://github.com/nafizemitaj/covid-analysis",
+      "liveLink": "#",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "HR Analytics Report",
+      "category": "Business Intelligence",
+      "description": "Analyzed employee data to uncover patterns in attrition, performance, and engagement. Created an Excel-based dashboard for HR teams with no technical background.",
+      "problem": "HR team needed insights from survey and payroll data but had no analytics tools.",
+      "analysis": "Used advanced Excel (pivot tables, VLOOKUP, Power Query) and SQL to merge datasets and calculate attrition rates by department and tenure.",
+      "result": "Identified that employees in their 2nd year were 3x more likely to leave. HR implemented a targeted mentorship program.",
+      "tools": [
+        "Excel",
+        "SQL",
+        "Power Query"
+      ],
+      "image": "assets/images/project4.jpg",
+      "githubLink": "https://github.com/nafizemitaj/hr-analytics",
+      "liveLink": "#",
+      "featured": false
+    }
+  ],
+  "stats": [
+    {
+      "number": "15+",
+      "label": "Projects Completed"
+    },
+    {
+      "number": "5+",
+      "label": "Tools Mastered"
+    },
+    {
+      "number": "87%",
+      "label": "Best Model Accuracy"
+    },
+    {
+      "number": "1",
+      "label": "Master's Degree"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Syeda Suaiba Anwar",
+      "role": "Thesis Supervisor, East Delta University",
+      "text": "Nafiz demonstrated exceptional analytical thinking and the ability to communicate complex findings clearly. Their work on the capstone project was outstanding."
+    },
+    {
+      "name": "Nakul Khanna",
+      "role": "Managing Director, We Source International Limited",
+      "text": "Nafiz's internship dashboard project saved our team hours of work every week. Their attention to detail and proactive communication was impressive."
+    }
+  ],
+  "contact": {
+    "heading": "Let's Work Together",
+    "subheading": "I'm open to full-time roles, freelance projects, and data collaboration. Let's connect!",
+    "formspreeEndpoint": "YOUR_FORMSPREE_ID_HERE"
+  }
+}
